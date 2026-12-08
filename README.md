@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/hushmonkey/makefun-u-pucuys-the-one-sentence-office-joke-off-58c79c87/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 [![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/hushmonkey/makefun-u-pucuys-the-one-sentence-office-joke-off-58c79c87/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
-Our boss scheduled a meeting about the meeting about the meeting, and the only punctual attendee was the passive-aggressive reply-all chain.
+I put my resignation letter in the printer queue behind 400 pages of someone else's spreadsheet.
 
 ## Run it
 
@@ -14,7 +14,7 @@ python3 main.py
 
 Writes the line to `/output/entry.txt` after checking the 1-199 character gate.
 
-Verified locally: output is a single 141-character line.
+Verified locally: output is a single 96-character line.
 
 ---
 

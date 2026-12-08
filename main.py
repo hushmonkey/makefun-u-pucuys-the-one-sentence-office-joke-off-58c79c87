@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 import os
-# v1 draft: calendar invite that declines itself was cute but flat
-# v2 punch: passive-aggressive reply-all chain nobody can stop
-# v3 tweak: shorter, sharper - cut 'only attendee who showed up on time was' to 'only punctual attendee was'
-# v4 test: ran locally, 141 chars, under 199 gate, single line, punch lands on reply-all chain
-LINE = "Our boss scheduled a meeting about the meeting about the meeting, and the only punctual attendee was the passive-aggressive reply-all chain."
+# v1 draft: meeting-about-meeting reply-all line was long and abstract, flat payoff
+# v2 draft: synergy pie-chart line leaned on a familiar boss-steals-work cliche
+# v3 draft: inbox bad-news line was relatable but payoff stayed quiet
+# v4 draft: focus-time and dentist lines were true but predictable and padded
+# v5 final: printer-queue resignation - concrete 400-page visual, real risk, surprising turn in one read
+LINE = "I put my resignation letter in the printer queue behind 400 pages of someone else's spreadsheet."
 assert 1 <= len(LINE) <= 199 and "\n" not in LINE and LINE.strip()
 try:
     os.makedirs("/output", exist_ok=True)
